@@ -31,5 +31,6 @@ This table provides an overview of the filenames and the enabled function.
 | cfg_enableFtms  |   |   |
 
 Example:
+
 ![enable_hidden_features_example](https://user-images.githubusercontent.com/53038537/162605757-775e8f86-34d7-4896-a3e2-4e60cc0e7f33.png)
 
